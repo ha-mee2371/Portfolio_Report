@@ -20,6 +20,27 @@
 
 const articles = [
   {
+    category: "IP", 
+    title: "テクノロジー用語集",
+    desc: "2026年度のシラバスまで対応してるはず。AI生成＆間違った問題しか見直してないから精度不明。",
+    tags: ["用語集"],
+    url: "https://ha-mee2371.github.io/Portfolio_Report/notes/ITP_Technology.html"
+  },
+  {
+    category: "IP", 
+    title: "マネジメント用語集",
+    desc: "2026年度のシラバスまで対応してるはず。AI生成＆間違った問題しか見直してないから精度不明。",
+    tags: ["用語集"],
+    url: "https://ha-mee2371.github.io/Portfolio_Report/notes/ITP_Management.html"
+  },
+  {
+    category: "IP",
+    title: "ストラテジ用語集",
+    desc: "2026年度のシラバスまで対応してるはず。AI生成＆間違った問題しか見直してないから精度不明。",
+    tags: ["用語集"],
+    url: "https://ha-mee2371.github.io/Portfolio_Report/notes/ITP_Strategy.html"
+  },
+  {
     category: "Other",
     title: "【自作PWA】自分専用の自己管理アプリを作った話",
     desc: "自分専用のPWAを制作した日記です。",
