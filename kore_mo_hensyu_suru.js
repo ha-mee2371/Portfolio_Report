@@ -21,6 +21,13 @@
 const articles = [
   {
     category: "IP", 
+    title: "過去問1週目まとめ",
+    desc: "過去問を解いて不正解だった用語とその類似する用語をまとめたもの。",
+    tags: ["用語集"],
+    url: "https://ha-mee2371.github.io/Portfolio_Report/notes/ITP_Kakomon1.html"
+  },
+  {
+    category: "IP", 
     title: "テクノロジー用語集",
     desc: "2026年度のシラバスまで対応してるはず。AI生成＆間違った問題しか見直してないから精度不明。",
     tags: ["用語集"],
