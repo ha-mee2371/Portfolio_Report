@@ -19,6 +19,12 @@
 
 const articles = [
   {
+    category: "Other", 
+    title: "【自作PWA】家族で使う買い物リストアプリ「mamazon」を作った話",
+    desc: "家族専用のPWAを制作した日記です。",
+    url: "https://ha-mee2371.github.io/Portfolio_Report/notes/mamazon.html"
+  },
+  {
     category: "IP", 
     title: "過去問1週目まとめ",
     desc: "過去問を解いて不正解だった用語とその類似する用語をまとめたもの。",

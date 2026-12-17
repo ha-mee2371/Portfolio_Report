@@ -203,3 +203,6 @@ code.inline {
 .checker-wrap { position: relative; }
 .footer-checker { display: grid; width: 100%; }
 .header-nav { padding: 16px 20px 0; }
+
+/* マーカー（ビール色） */
+mark { background: #f9c846; color: #1a1a1a; padding: 0 3px; border-radius: 3px; }
