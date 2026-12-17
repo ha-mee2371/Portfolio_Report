@@ -20,6 +20,12 @@
 const articles = [
   {
     category: "Other", 
+    title: "【自作PWA】自己管理アプリをVer.2に作り直した話",
+    desc: "以前制作した自分専用のPWAを改修した日記です。",
+    url: "https://ha-mee2371.github.io/Portfolio_Report/notes/DashBoard2.html"
+  },
+  {
+    category: "Other", 
     title: "【自作PWA】家族で使う買い物リストアプリ「mamazon」を作った話",
     desc: "家族専用のPWAを制作した日記です。",
     url: "https://ha-mee2371.github.io/Portfolio_Report/notes/mamazon.html"
